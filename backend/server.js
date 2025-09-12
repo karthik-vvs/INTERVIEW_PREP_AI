@@ -15,7 +15,7 @@ const app=express();
 // Middlewars to handle CORS
 app.use(
     cors({
-        origin: "http://localhost:5173",
+        origin: "https://golden-rolypoly-d9483a.netlify.app",
         methods: ["GET", "POST", "PUT", "DELETE"],
         allowedHeaders: ["Content-Type", "Authorization"],
 
